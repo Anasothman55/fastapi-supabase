@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload</title>
+    <link 
+      rel="stylesheet"  
+      type="text/css"
+      href="{{ url_for('static', path='style.css') }}"
+    />
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+  </head>   
+  <body >
+    <div class="container">
+      <div class="upload">
+        <h1>Upload</h1>
+        <form  method="post" id="upload_form">
+          <label for="file" class="custum-file-upload">
+          <div class="text">
+            <span>Click to upload image</span>
+            </div>
+            <input id="file" name="file" type="file">
+          </label>        
+        </form>
+      </div>
+
+
+    </div>
+    <main id="image-list" class="image-list"></main>
+
+
+
+    <script type="module" src="{{ url_for('static', path='js/main.js') }}"></script>
+  </body>
+</html>

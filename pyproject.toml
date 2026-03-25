@@ -1,0 +1,11 @@
+[project]
+name = "imgupload"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "aiofiles>=25.1.0",
+  "fastapi[all]>=0.133.0",
+  "supabase>=2.28.0",
+]
